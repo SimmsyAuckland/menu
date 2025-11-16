@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Untappd Menu Embed</title>
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+  }
+</style>
+</head>
+<body>
+<div id="menu-container"></div>
+
+<script type="text/javascript">
+!function(e,t){
+    var n=document.createElement("script"),
+    a=document.getElementsByTagName("script")[0];
+    n.async=1,
+    a.parentNode.insertBefore(n,a),
+    n.onload=n.onreadystatechange=function(e,a){
+        (a||!n.readyState||/loaded|complete/.test(n.readyState)) &&
+        (n.onload=n.onreadystatechange=null,
+        n=void 0,
+        a||t&&t())
+    },
+    n.src=e
+}(
+ "https://embed-menu-preloader.untappdapi.com/embed-menu-preloader.min.js",
+ function(){ PreloadEmbedMenu("menu-container", 23403, 89413); }
+);
+</script>
+</body>
+</html>
